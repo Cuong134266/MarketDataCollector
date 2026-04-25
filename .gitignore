@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node (for future website)
+node_modules/
+dist/
+.env
+.env.local
+
+# Secrets
+*api_key*
+*secret*
+
+# Temp
+*.tmp
+*.log
